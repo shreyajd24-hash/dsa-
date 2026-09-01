@@ -1,0 +1,16 @@
+//capacity means how much boxes are created to store this and if box is full then it double it
+#include<iostream>
+#include<vector>
+using namespace std;
+int main(){
+    vector<int>v;   
+    v.push_back(6);   
+    cout<<v.capacity()<<endl;
+
+    v.push_back(2);
+    cout<<v.capacity()<<endl;
+
+    v.push_back(3);  
+    cout<<v.capacity()<<endl; 
+
+}
